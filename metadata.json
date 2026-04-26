@@ -1,0 +1,5 @@
+{
+  "name": "PDFLoveYou",
+  "description": "A comprehensive suite of client-side PDF tools including merge, split, rotate, and watermark, featuring a usage analytics dashboard.",
+  "requestFramePermissions": []
+}
